@@ -653,5 +653,34 @@
             "davranis": []
         },
         "login_token": "fb707faa9956425f9b53647f6449352e"
+    },
+    "serdalcevheribucak@gmail.com": {
+        "password_hash": "04402b522adf123d0b682f455b24e96a25d9d9c8c7b3eb77a723fbf0eac3fb9f",
+        "ad_soyad": "Serdal cevheribucak",
+        "level": "4.0",
+        "city_registered": "İzmir",
+        "ilce": "Karşıyaka",
+        "suspended": false,
+        "frozen": false,
+        "delete_requested": false,
+        "is_bot": false,
+        "phone": "",
+        "contact_visibility": "eslesince",
+        "privacy": {
+            "ghost": false,
+            "show_rating": true
+        },
+        "radar": {
+            "active": false,
+            "courts": [],
+            "levels": [],
+            "types": []
+        },
+        "ratings": {
+            "zaman": [],
+            "seviye": [],
+            "davranis": []
+        },
+        "login_token": "e280f29fc37943688d501b9d4b28ecc4"
     }
 }
